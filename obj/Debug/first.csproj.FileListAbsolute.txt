@@ -1,0 +1,8 @@
+C:\CS\first\obj\Debug\first.csproj.AssemblyReference.cache
+C:\CS\first\obj\Debug\first.csproj.CoreCompileInputs.cache
+C:\CS\first\bin\Debug\first.exe.config
+C:\CS\first\bin\Debug\first.exe
+C:\CS\first\bin\Debug\first.pdb
+C:\CS\first\obj\Debug\first.exe
+C:\CS\first\obj\Debug\first.pdb
+C:\CS\first\obj\Debug\first.exe.config
